@@ -1,0 +1,6 @@
+gTTS
+SpeechRecognition
+librosa
+matplotlib
+numpy
+PyAudio
