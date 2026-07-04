@@ -15,7 +15,7 @@ def test_audio_analysis():
     print("="*50)
     
     # Проверяем наличие тестового файла
-    test_file = "results/povernite-nalevo.wav"
+    test_file = "/Users/sleepy13/Desktop/projects/practice_3/tests/povernite-nalevo.wav"
     
     if not os.path.exists(test_file):
         print(f"\n[ОШИБКА] Файл {test_file} не найден")

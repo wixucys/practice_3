@@ -14,7 +14,7 @@ def test_stt():
     print("ТЕСТ: Распознавание речи")
     print("="*50)
     
-    test_file = "povernite-nalevo.wav"
+    test_file = "/Users/sleepy13/Desktop/projects/practice_3/tests/povernite-nalevo.wav"
     
     if not os.path.exists(test_file):
         print(f"\n[ОШИБКА] Файл {test_file} не найден")
